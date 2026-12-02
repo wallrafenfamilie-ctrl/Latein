@@ -1,4 +1,2 @@
-1. In der bestehenden App Backup exportieren.
-2. Alle entpackten Dateien in GitHub Repository Latein im Stammverzeichnis hochladen, bestehende Dateien ersetzen.
-3. Commit changes.
-4. Nach GitHub Pages Deployment App neu starten; bei Cache-Problemen App vollständig schließen und erneut öffnen.
+Latin Quest 2.6 – Schultraining
+Vor Update in alter App Sicherung exportieren. ZIP entpacken und Inhalt (nicht den Ordner) in dasselbe GitHub-Pages-Verzeichnis hochladen, vorhandene Dateien ersetzen. Gleiche URL beibehalten. Nach Deployment online neu öffnen, ggf. zweimal neu laden. Keine Website-Daten löschen. Schultraining > Lektion 23 direkt lernen. 33 Originaleinträge. Vorläufiger V7-Stand, unbestätigte Korrekturvorschläge nicht automatisch übernommen.
